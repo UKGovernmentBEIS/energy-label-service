@@ -68,10 +68,10 @@ public class WasherDryerForm extends StandardTemplateForm40Char {
   private String washingCycleWaterConsumption;
 
   @FieldPrompt("Hours")
-  @Digits(integer = 1, fraction = 0, message = "Enter a number of hours for the complete cycle, up to 1 digit. If the complete cycle is under 1 hour, enter 0")
+  @Digits(integer = 2, fraction = 0, message = "Enter a number of hours for the complete cycle, up to 2 digits. If the complete cycle is under 1 hour, enter 0")
   @Schema(
       type = "integer",
-      description = "Number of hours for the complete cycle, up to 1 digit. If the complete cycle is under 1 hour, enter 0"
+      description = "Number of hours for the complete cycle, up to 2 digits. If the complete cycle is under 1 hour, enter 0"
   )
   @NotNull
   private String completeCycleDurationHours;
@@ -86,10 +86,10 @@ public class WasherDryerForm extends StandardTemplateForm40Char {
   private String completeCycleDurationMinutes;
 
   @FieldPrompt("Hours")
-  @Digits(integer = 1, fraction = 0, message = "Enter a number of hours for the washing cycle, up to 1 digit. If the washing cycle is under 1 hour, enter 0")
+  @Digits(integer = 2, fraction = 0, message = "Enter a number of hours for the washing cycle, up to 2 digits. If the washing cycle is under 1 hour, enter 0")
   @Schema(
       type = "integer",
-      description = "Number of hours for the washing cycle, up to 1 digit. If the washing cycle is under 1 hour, enter 0"
+      description = "Number of hours for the washing cycle, up to 2 digits. If the washing cycle is under 1 hour, enter 0"
   )
   @NotNull
   private String washingCycleDurationHours;
