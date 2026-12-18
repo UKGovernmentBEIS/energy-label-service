@@ -1,5 +1,6 @@
 <#include '../../layout.ftl'>
 <#assign easementInsetText>
+
   <#if labelMode=='ENERGY'>
     Now you have chosen to use the easement label, you will also need to use the product information sheet which accords with it.
     You can <a href="<@spring.url'/assets/files/tumble-dryer-easement-product-information-sheet.docx'/>" class="govuk-link" download>download a template product information sheet (Word document)</a> to complete.

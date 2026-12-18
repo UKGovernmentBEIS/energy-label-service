@@ -1,5 +1,3 @@
-For the condenser tumble dryers template, you can add the classes condensationEfficiencyClassA through to condensationEfficiencyClassG to the condensationEfficiency element to make the applicable condensation efficiency rating larger and bold. This should be in addition to the cls-70 class already on the element.
-
 For the 2025 label: 
 * Add the classes `subscaleA` through to `subscaleE` to the `repairabilityClass`, `condensingClass` and `soundClass` elements to make the applicable subscale class rating larger and bold. This should be in addition to the classes already on the element.
 * There are four variants of this label, which show different icons in the top row:
